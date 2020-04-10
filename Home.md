@@ -12,6 +12,7 @@ Welcome to the tekweb1800016058-buku-alamat wiki!
 ![seratus9 ](https://user-images.githubusercontent.com/62317435/78978021-49d5e000-7b43-11ea-8175-d6a9ecd4a601.jpg)
 ![seratussepuluh](https://user-images.githubusercontent.com/62317435/78978093-67a34500-7b43-11ea-8f60-61c415ee4c5d.jpg)
 
+
 ![seratus11 ](https://user-images.githubusercontent.com/62317435/78978028-4b9fa380-7b43-11ea-9a50-30a6b686d8dc.jpg)
 ![seratus12 ](https://user-images.githubusercontent.com/62317435/78978035-4d696700-7b43-11ea-8598-5713bdd55038.jpg)
 ![seratustigabelas ](https://user-images.githubusercontent.com/62317435/78978095-696d0880-7b43-11ea-8436-edac4629f7f0.jpg)
@@ -21,6 +22,8 @@ Welcome to the tekweb1800016058-buku-alamat wiki!
 ![seratus17 ](https://user-images.githubusercontent.com/62317435/78978075-5f4b0a00-7b43-11ea-93ce-8a270adb2bf1.jpg)
 ![118](https://user-images.githubusercontent.com/62317435/78978178-86a1d700-7b43-11ea-8735-f5d4ed4f013e.jpg)
 ![119 ](https://user-images.githubusercontent.com/62317435/78978180-87d30400-7b43-11ea-80e3-a8f845602b7c.jpg)
+
+
 
 ![120 ](https://user-images.githubusercontent.com/62317435/78978181-886b9a80-7b43-11ea-877e-9c32853cd415.jpg)
 ![121 ](https://user-images.githubusercontent.com/62317435/78978183-899cc780-7b43-11ea-9832-fbe14cf7e253.jpg)
