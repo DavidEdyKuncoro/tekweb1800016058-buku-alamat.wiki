@@ -1,37 +1,50 @@
-Welcome to the tekweb1800016058-buku-alamat wiki!
+![penting16](https://user-images.githubusercontent.com/62317435/79000997-e7e39d80-7b77-11ea-9450-614138db31c6.jpg)
 
-![seratus](https://user-images.githubusercontent.com/62317435/78977973-375ba680-7b43-11ea-9a46-cca928e46072.jpg)
-![seratus1 ](https://user-images.githubusercontent.com/62317435/78977977-39256a00-7b43-11ea-86c2-f9a178744970.jpg)
-![seratus2 ](https://user-images.githubusercontent.com/62317435/78977985-3b87c400-7b43-11ea-913d-ce6a5b21e54c.jpg)
-![seratus3 ](https://user-images.githubusercontent.com/62317435/78977991-3dea1e00-7b43-11ea-8370-a42b7e5b5814.jpg)
-![seratus4 ](https://user-images.githubusercontent.com/62317435/78978004-43476880-7b43-11ea-8f24-ba5894cc0282.jpg)
-![seratus5 ](https://user-images.githubusercontent.com/62317435/78978009-45112c00-7b43-11ea-9bee-8a47393bd1fc.jpg)
-![seratusenam ](https://user-images.githubusercontent.com/62317435/78978091-65d98180-7b43-11ea-8353-41b2b6d2315e.jpg)
-![seratus7 ](https://user-images.githubusercontent.com/62317435/78978013-46daef80-7b43-11ea-9e92-e378e9305121.jpg)
-![seratus8 ](https://user-images.githubusercontent.com/62317435/78978017-480c1c80-7b43-11ea-8caf-e8fa31d64054.jpg)
-![seratus9 ](https://user-images.githubusercontent.com/62317435/78978021-49d5e000-7b43-11ea-8175-d6a9ecd4a601.jpg)
-![seratussepuluh](https://user-images.githubusercontent.com/62317435/78978093-67a34500-7b43-11ea-8f60-61c415ee4c5d.jpg)
+![penting18](https://user-images.githubusercontent.com/62317435/79001064-034ea880-7b78-11ea-82ba-49e833311b54.jpg)
+![penting19](https://user-images.githubusercontent.com/62317435/79001084-0f3a6a80-7b78-11ea-9f79-b1dbeb4a924a.jpg)
+![penting20](https://user-images.githubusercontent.com/62317435/79001092-13668800-7b78-11ea-8246-8203ed46e065.jpg)
+![penting21](https://user-images.githubusercontent.com/62317435/79001102-19f4ff80-7b78-11ea-9595-0e7a3ac55fd4.jpg)
+![penting24](https://user-images.githubusercontent.com/62317435/79001121-21b4a400-7b78-11ea-8652-9d7181519eaf.jpg)
+![penting29 ](https://user-images.githubusercontent.com/62317435/79001175-35f8a100-7b78-11ea-96fd-ae8536473170.jpg)
+![pentingfive](https://user-images.githubusercontent.com/62317435/79001182-37c26480-7b78-11ea-9000-9bcc30b3d8ca.jpg)
+![tigapuluh](https://user-images.githubusercontent.com/62317435/79001185-38f39180-7b78-11ea-9dd1-cd4db09c98b7.jpg)
+![penting 1](https://user-images.githubusercontent.com/62317435/79001187-3a24be80-7b78-11ea-8642-ab2c65623c44.jpg)
+![penting 11](https://user-images.githubusercontent.com/62317435/79001199-3e50dc00-7b78-11ea-9703-d3748f02d675.jpg)
+![penting 22](https://user-images.githubusercontent.com/62317435/79001202-401a9f80-7b78-11ea-8902-6efd7407a524.jpg)
+![penting 23](https://user-images.githubusercontent.com/62317435/79001204-40b33600-7b78-11ea-827c-99ad6340b351.jpg)
+![penting 25](https://user-images.githubusercontent.com/62317435/79001209-427cf980-7b78-11ea-8dd4-b6ed7e6c61a6.jpg)
+![penting 31](https://user-images.githubusercontent.com/62317435/79001210-43ae2680-7b78-11ea-8954-74ad6234dc16.jpg)
+![penting 32](https://user-images.githubusercontent.com/62317435/79001216-46108080-7b78-11ea-879d-2b423e5023af.jpg)
+![penting2 ](https://user-images.githubusercontent.com/62317435/79001218-47da4400-7b78-11ea-9522-6f15ccd9d5b9.jpg)
+![penting3 ](https://user-images.githubusercontent.com/62317435/79001223-490b7100-7b78-11ea-8c26-23a500282a80.jpg)
+![penting4](https://user-images.githubusercontent.com/62317435/79001234-4f015200-7b78-11ea-8442-f472b59aeed7.jpg)
+![penting6 ](https://user-images.githubusercontent.com/62317435/79001236-4f99e880-7b78-11ea-86bb-1bd701aaf377.jpg)
+![penting7 ](https://user-images.githubusercontent.com/62317435/79001246-545e9c80-7b78-11ea-8e4f-3495edccedc6.jpg)
+![penting8 ](https://user-images.githubusercontent.com/62317435/79001253-558fc980-7b78-11ea-824e-508ca90873a5.jpg)
+![penting9 ](https://user-images.githubusercontent.com/62317435/79001261-5a547d80-7b78-11ea-93b9-99cb1e451939.jpg)
+![penting10 ](https://user-images.githubusercontent.com/62317435/79001270-5e809b00-7b78-11ea-9a2e-af879caedf6e.jpg)
+![penting12](https://user-images.githubusercontent.com/62317435/79001274-5fb1c800-7b78-11ea-876b-502d520ed24a.jpg)
 
 
-![seratus11 ](https://user-images.githubusercontent.com/62317435/78978028-4b9fa380-7b43-11ea-9a50-30a6b686d8dc.jpg)
-![seratus12 ](https://user-images.githubusercontent.com/62317435/78978035-4d696700-7b43-11ea-8598-5713bdd55038.jpg)
-![seratustigabelas ](https://user-images.githubusercontent.com/62317435/78978095-696d0880-7b43-11ea-8436-edac4629f7f0.jpg)
-![seratus14 ](https://user-images.githubusercontent.com/62317435/78978041-4fcbc100-7b43-11ea-8311-1e2550c3a1c8.jpg)
-![seratus15](https://user-images.githubusercontent.com/62317435/78978050-53f7de80-7b43-11ea-8816-8ad93cae09a7.jpg)
-![seratus16 ](https://user-images.githubusercontent.com/62317435/78978067-5c501980-7b43-11ea-9ef2-8569ca62ca3f.jpg)
-![seratus17 ](https://user-images.githubusercontent.com/62317435/78978075-5f4b0a00-7b43-11ea-93ce-8a270adb2bf1.jpg)
-![118](https://user-images.githubusercontent.com/62317435/78978178-86a1d700-7b43-11ea-8735-f5d4ed4f013e.jpg)
-![119 ](https://user-images.githubusercontent.com/62317435/78978180-87d30400-7b43-11ea-80e3-a8f845602b7c.jpg)
 
 
 
-![120 ](https://user-images.githubusercontent.com/62317435/78978181-886b9a80-7b43-11ea-877e-9c32853cd415.jpg)
-![121 ](https://user-images.githubusercontent.com/62317435/78978183-899cc780-7b43-11ea-9832-fbe14cf7e253.jpg)
-![12dua ](https://user-images.githubusercontent.com/62317435/78978153-7d186f00-7b43-11ea-91e7-cc648289497b.jpg)
-![12tiga ](https://user-images.githubusercontent.com/62317435/78978169-843f7d00-7b43-11ea-9af2-b8cbd54d19f5.jpg)
-![12empat ](https://user-images.githubusercontent.com/62317435/78978156-7ee23280-7b43-11ea-933f-3f6b43f1ff3c.jpg)
-![12lima ](https://user-images.githubusercontent.com/62317435/78978168-830e5000-7b43-11ea-97a1-b7ecccc4bac5.jpg)
-![12enam ](https://user-images.githubusercontent.com/62317435/78978158-7f7ac900-7b43-11ea-8b80-a38821558619.jpg)
-![12tujuh ](https://user-images.githubusercontent.com/62317435/78978173-8570aa00-7b43-11ea-93a5-8f69bb665121.jpg)
-![seratus28](https://user-images.githubusercontent.com/62317435/78978088-640fbe00-7b43-11ea-868f-8e88849e1523.jpg)
-![129 ](https://user-images.githubusercontent.com/62317435/78978187-8a355e00-7b43-11ea-8e45-314e366b6374.jpg)
+
+
+
+
+
+
+
+
+
+
+
+
+
+![penting13 ](https://user-images.githubusercontent.com/62317435/79001286-650f1280-7b78-11ea-83d3-d4c56f832d53.jpg)
+![penting14 ](https://user-images.githubusercontent.com/62317435/79001303-6d674d80-7b78-11ea-92f2-c14a31f5d523.jpg)
+![penting15](https://user-images.githubusercontent.com/62317435/79001317-70623e00-7b78-11ea-9555-4b1fc2ead816.jpg)
+![penting26 ](https://user-images.githubusercontent.com/62317435/79001135-26795800-7b78-11ea-9a4c-5437bcdf9a2f.jpg)
+
+![penting27](https://user-images.githubusercontent.com/62317435/79001151-2e38fc80-7b78-11ea-9bd3-371055862d34.jpg)
