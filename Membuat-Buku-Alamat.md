@@ -22,73 +22,91 @@ Tahapan Pembuatan Buku-Alamat menggunakan Angular dan Database!
 
 ![penting 1](https://user-images.githubusercontent.com/62317435/79001187-3a24be80-7b78-11ea-8642-ab2c65623c44.jpg)
 
+
 Kemudian buka appmodule.ts. Fungsi “matToolbarmodule” ini untuk membuat navigasi toolbar. kemudian import “matToolbarmodule” seperti berikut ini : 
 
 ![penting2 ](https://user-images.githubusercontent.com/62317435/79001218-47da4400-7b78-11ea-9522-6f15ccd9d5b9.jpg)
+
 
 Kemudian buka appcomponent.html lalu masukan code seperti berikut ini : 
 
 ![penting3 ](https://user-images.githubusercontent.com/62317435/79001223-490b7100-7b78-11ea-8c26-23a500282a80.jpg)
 
+
 Lalu untuk tampilannya akan menjadi seperti berikut ini : 
 
 ![penting4](https://user-images.githubusercontent.com/62317435/79001234-4f015200-7b78-11ea-8442-f472b59aeed7.jpg)
+
 
 Kemudian buka appcomponent.css, dan masukkan code seperti berikut ini : 
 
 ![pentingfive](https://user-images.githubusercontent.com/62317435/79001182-37c26480-7b78-11ea-9000-9bcc30b3d8ca.jpg)
 
+
 Kemudian buka kembali appcomponent.html, dan tambahkan sedikit code tambahkan alamat seperti berikut ini : 
 
 ![penting6 ](https://user-images.githubusercontent.com/62317435/79001236-4f99e880-7b78-11ea-86bb-1bd701aaf377.jpg)
+
 
 Lalu untuk tampilannya akan menjadi seperti berikut ini : 
 
 ![penting7 ](https://user-images.githubusercontent.com/62317435/79001246-545e9c80-7b78-11ea-8e4f-3495edccedc6.jpg)
 
+
 Kemudian buka lagi app component.html, tambahkanlah kode hingga menjadi seperti berikut ini : 
 
 ![penting8 ](https://user-images.githubusercontent.com/62317435/79001253-558fc980-7b78-11ea-824e-508ca90873a5.jpg)
+
 
 Kemudian tambahkanlah code “container” pada appcomponent.css, fungsi container ini untuk mengatur padding pada halaman html. 
 
 ![penting9 ](https://user-images.githubusercontent.com/62317435/79001261-5a547d80-7b78-11ea-93b9-99cb1e451939.jpg)
 
+
 Lalu untuk tampilannya akan menjadi seperti berikut ini : 
 
 ![penting10 ](https://user-images.githubusercontent.com/62317435/79001270-5e809b00-7b78-11ea-9a2e-af879caedf6e.jpg)
+
 
 Kemudian buka app component.html, dan tambahkanlah beberapa code seperti berikut ini : 
 
 ![penting 11](https://user-images.githubusercontent.com/62317435/79001199-3e50dc00-7b78-11ea-9703-d3748f02d675.jpg)
 
+
 Lalu untuk tampilannya akan menjadi seperti berikut ini : 
 
 ![penting12](https://user-images.githubusercontent.com/62317435/79001274-5fb1c800-7b78-11ea-876b-502d520ed24a.jpg)
+
 
 Kemudian cari folder tambah-alamatcomponent.html, kemudian tambahkan code berikut ini di bagian tambah alamat. Code tambahan untuk menginput data Nama, Alamat, Kota, Provinsi, KodePos, dan Nomor hp. Seperti berikut ini : 
 
 ![penting13 ](https://user-images.githubusercontent.com/62317435/79001286-650f1280-7b78-11ea-83d3-d4c56f832d53.jpg)
 
+
 Kemudian buka appcomponent.html, tambahkan code seperti berikut ini : 
 
 ![penting14 ](https://user-images.githubusercontent.com/62317435/79001303-6d674d80-7b78-11ea-92f2-c14a31f5d523.jpg)
+
 
 Lalu untuk tampilannya akan menjadi seperti berikut ini : 
 
 ![penting15](https://user-images.githubusercontent.com/62317435/79001317-70623e00-7b78-11ea-9555-4b1fc2ead816.jpg)
 
+
 Lalu perintah untuk menambahkan component detail-alamat. Isi dari component detail-alamat yaitu dalam bentuk .css, .ts, .html, .spec.ts. Untuk menambahkannya cukup dengan perintah “ ng generate component detail-alamat”. Gamabarannya seperti berikut ini : 
 
 ![penting16](https://user-images.githubusercontent.com/62317435/79000997-e7e39d80-7b77-11ea-9450-614138db31c6.jpg)
+
 
 Lalu perintah untuk menambahkan component dialog-konfirmasi. Isi dari component dialog-konfirmasi yaitu dalam bentuk .css, .ts, .html, .spec.ts. Untuk menambahkannya cukup dengan perintah “ ng generate component dialog-konfirmasi”. Gamabarannya seperti berikut ini : 
 
 ![selip](https://user-images.githubusercontent.com/62317435/79046382-dfa06680-7c3a-11ea-8f4c-079bbbfb9f99.jpg)
 
+
 Lalu untuk tampilannya yaitu untuk menampilkan dialog konfirmasi untuk menghapus data seperti berikut : 
 
 ![Capture](https://user-images.githubusercontent.com/62317435/79046325-7882b200-7c3a-11ea-85ff-e467bf89d5cf.JPG)
+
 
 Setelah itu buka link : “github https://github.com/faridsurya/restapi_codeigniter3” untuk mendownload rest-api. Seperti berikut ini : 
 
@@ -96,25 +114,126 @@ Setelah itu buka link : “github https://github.com/faridsurya/restapi_codeigni
 
 Note : “Setelah mendownload rest-api, pindahkan seluruh datanya ke dalam Folder Httdoc yang ada di Xampp, dan jangan lupa ubah namanya menjadi rest-api.”
 
+
 Lanjut ke tahap selanjutnya yaitu membuat apiservice.ts, dengan perintah yang dituliskan di Cmd seperti berikut ini “ ng g service api”  
 
+![api](https://user-images.githubusercontent.com/62317435/79047407-86d3cc80-7c40-11ea-8c0e-0ccc036c7a06.jpg)
+
+
+Kemudian kita mengecek status network dalam website. Dengan cara menekan tombol (Ctrl+Shift+i ). Maka akan muncul tampilan seperti berikut 
+
 ![penting19](https://user-images.githubusercontent.com/62317435/79001084-0f3a6a80-7b78-11ea-9f79-b1dbeb4a924a.jpg)
+
 
 Lanjut untuk membuat database melalui link “localhost/phpmyAdmin”. Untuk nama databasenya “buku-alamat”. Dan untuk tabelnya diberi nama “alamat”, lalu ada 8 kolom yaitu “ id, nama, hp, alamat ,kota ,propinsi ,email ,dan kodepos”. Untuk Primary key kolom “id”. Untuk lebih jelasnya seperti digamabr berikut ini : 
 
 ![penting20](https://user-images.githubusercontent.com/62317435/79001092-13668800-7b78-11ea-8246-8203ed46e065.jpg)
 
 
+Mengupdate file/data dalam api.service.ts menjadi seperti berikut ini : 
+
+![update](https://user-images.githubusercontent.com/62317435/79047681-63aa1c80-7c42-11ea-9279-20a3c6ed324a.jpg)
+
+
+Kemudian mengecek lagi network  dalam html dengan cara (Ctrl+shift+i), jika hasilnya seperti Digambar silahkan lanjut ke tahap berikutnya : 
+
+![data](https://user-images.githubusercontent.com/62317435/79047749-cd2a2b00-7c42-11ea-91a6-98b1e6ba6ee4.jpg)
+
+
+Kemudian Update lagi data/file di dalam app.component.html menjadi seperti berikut ini : 
+
+![nope](https://user-images.githubusercontent.com/62317435/79047880-9d2f5780-7c43-11ea-860c-529150ba3026.jpg)
+
+
+Kemudian tampilan pada buku-alamat akan otomatis berubah ke data yang ada di dalam database yang sudah kita buat tadi. Seperti berikut ini : 
+
+![tampilan](https://user-images.githubusercontent.com/62317435/79047964-0616cf80-7c44-11ea-830b-b5e9c0fbdac2.jpg)
+
+
+Lalu kita melakukan update file di bagian api.service.ts. Disini kita menambah beberapa fungsi seperti baca dan simpan. Untuk code lebih lengkapnya seperti berikut ini : 
+
+![Simpan ](https://user-images.githubusercontent.com/62317435/79048036-82a9ae00-7c44-11ea-9d70-c5d115508bc8.jpg)
+
+
+Kemudian update file juga untuk bagian tambah-alamat.html nya menjadi seperti ini. Agar data bisa disimpan. Untuk lebih detailnya seperti berikut ini : 
 
 ![penting21](https://user-images.githubusercontent.com/62317435/79001102-19f4ff80-7b78-11ea-9595-0e7a3ac55fd4.jpg)
+
+
+Kemudian kita coba untuk menambah data. Klik tambah alamat yang berada di pojok kanan atas, setelah itu isi datanya secara lengkap dan klik simpan. Contohnya seperti berikut ini : 
+
 ![penting 22](https://user-images.githubusercontent.com/62317435/79001202-401a9f80-7b78-11ea-8902-6efd7407a524.jpg)
+
+
+Untuk hasilnya adalah sebagai berikut ini : 
+
 ![penting 23](https://user-images.githubusercontent.com/62317435/79001204-40b33600-7b78-11ea-827c-99ad6340b351.jpg)
+
+
+Tambahkan data sehingga menjadi seperti berikut ini : 
+
+![pol](https://user-images.githubusercontent.com/62317435/79048510-b803cb00-7c47-11ea-9e42-88072fa1e153.jpg)
+
+
+Kemudian update file pada app.component.ts untuk dapat mengedit alamat. Contoh codenya seperti berikut ini :
+
+![opop](https://user-images.githubusercontent.com/62317435/79048661-cbfbfc80-7c48-11ea-89a9-ce59f50c089b.jpg)
+
+
+Kemudian update file pada app.component.ts untuk dapat menghapus alamat. Contoh codenya seperti berikut ini :
+
+![image](https://user-images.githubusercontent.com/62317435/79048720-3a40bf00-7c49-11ea-8598-0c4c30fd3238.png)
+
+
+Kemudian cek juga di bagian api.service.ts apakah sudah lengkap semua seperti code berikut ini. 
+
 ![penting24](https://user-images.githubusercontent.com/62317435/79001121-21b4a400-7b78-11ea-8652-9d7181519eaf.jpg)
+
+
+Untuk hasilnya kita mencoba melihat data yang ada pada David Edy Kuncoro, seperti berikut ini : 
+
+![image](https://user-images.githubusercontent.com/62317435/79048806-d4086c00-7c49-11ea-8c3f-ee9c44ea61ce.png)
+
+
+Tadi kita sudah melihat bahwa pada alamat di data David Edy Kuncoro belum memiliki Rt dan Rw. Disini kita akan menambahkan data Rt dan Rw, klik titik tiga di pojok itu dan pilih edit. Kemudian isi data seperti di contoh dan simpan. Contohnya akan seperti berikut ini : 
+
 ![penting 25](https://user-images.githubusercontent.com/62317435/79001209-427cf980-7b78-11ea-8dd4-b6ed7e6c61a6.jpg)
+
 ![penting26 ](https://user-images.githubusercontent.com/62317435/79001135-26795800-7b78-11ea-9a4c-5437bcdf9a2f.jpg)
+
+
+Setelah data disimpan maka data akan otomatis kereset dan berubah menjadi data yang baru saja diinputkan. Mari kita lihat detail data terbaru pada data David Edy Kuncoro, seperti berikut ini : 
+
 ![penting27](https://user-images.githubusercontent.com/62317435/79001151-2e38fc80-7b78-11ea-9bd3-371055862d34.jpg)
+
+
+Kemudian kita mencoba untuk menghapus data dipsy, caranya itu klik titik tiga. Lalu pilih menu Hapus, seperti berikut ini 
+
+![image](https://user-images.githubusercontent.com/62317435/79048941-b2f44b00-7c4a-11ea-94ad-9d88bc7ac58c.png)
+
+
+Kemudian akan muncul alert, dan pilih saja Ya hapus! Contoh Alertnya seperti berikut ini : 
+
 ![penting29 ](https://user-images.githubusercontent.com/62317435/79001175-35f8a100-7b78-11ea-96fd-ae8536473170.jpg)
+
+
+Kemudian data akan secara otomatis terhapus. Seperti berikut ini : 
+
 ![tigapuluh](https://user-images.githubusercontent.com/62317435/79001185-38f39180-7b78-11ea-9dd1-cd4db09c98b7.jpg)
+
+
+Tahap terakhir adalah mendistribusikan aplikasi Angular agar dapat dijalankan pada browser. Jalankan perintah berikut ini:
+
 ![penting 31](https://user-images.githubusercontent.com/62317435/79001210-43ae2680-7b78-11ea-8954-74ad6234dc16.jpg)
+
+
+Kemudian data dipindahkan ke Folder Httdoc yang berada di Xampp, jangan lupa foldernya direname/diubah namanya menjadi buku-alamat. Seperti berikut ini 
+
 ![penting 32](https://user-images.githubusercontent.com/62317435/79001216-46108080-7b78-11ea-879d-2b423e5023af.jpg)
+
+
+Lalu kita coba mengakses dengan mengetik "localhost/buku-alamat/. Jika berhasil kita akan secara otomatis mengakses ke halaman buku-alamat. Seperti berikut ini : 
+
+![akses](https://user-images.githubusercontent.com/62317435/79049186-38c4c600-7c4c-11ea-8a82-632c3410663b.png)
+
 
