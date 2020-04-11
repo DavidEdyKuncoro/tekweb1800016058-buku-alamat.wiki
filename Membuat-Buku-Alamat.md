@@ -22,20 +22,60 @@ Tahapan Pembuatan Buku-Alamat menggunakan Angular dan Database!
 
 ![penting 1](https://user-images.githubusercontent.com/62317435/79001187-3a24be80-7b78-11ea-8642-ab2c65623c44.jpg)
 
+Kemudian buka appmodule.ts. Fungsi “matToolbarmodule” ini untuk membuat navigasi toolbar. kemudian import “matToolbarmodule” seperti berikut ini : 
 
 ![penting2 ](https://user-images.githubusercontent.com/62317435/79001218-47da4400-7b78-11ea-9522-6f15ccd9d5b9.jpg)
+
+Kemudian buka appcomponent.html lalu masukan code seperti berikut ini : 
+
 ![penting3 ](https://user-images.githubusercontent.com/62317435/79001223-490b7100-7b78-11ea-8c26-23a500282a80.jpg)
+
+Lalu untuk tampilannya akan menjadi seperti berikut ini : 
+
 ![penting4](https://user-images.githubusercontent.com/62317435/79001234-4f015200-7b78-11ea-8442-f472b59aeed7.jpg)
+
+Kemudian buka appcomponent.css, dan masukkan code seperti berikut ini : 
+
 ![pentingfive](https://user-images.githubusercontent.com/62317435/79001182-37c26480-7b78-11ea-9000-9bcc30b3d8ca.jpg)
+
+Kemudian buka kembali appcomponent.html, dan tambahkan sedikit code tambahkan alamat seperti berikut ini : 
+
 ![penting6 ](https://user-images.githubusercontent.com/62317435/79001236-4f99e880-7b78-11ea-86bb-1bd701aaf377.jpg)
+
+Lalu untuk tampilannya akan menjadi seperti berikut ini : 
+
 ![penting7 ](https://user-images.githubusercontent.com/62317435/79001246-545e9c80-7b78-11ea-8e4f-3495edccedc6.jpg)
+
+Kemudian buka lagi app component.html, tambahkanlah kode hingga menjadi seperti berikut ini : 
+
 ![penting8 ](https://user-images.githubusercontent.com/62317435/79001253-558fc980-7b78-11ea-824e-508ca90873a5.jpg)
+
+Kemudian tambahkanlah code “container” pada appcomponent.css, fungsi container ini untuk mengatur padding pada halaman html. 
+
 ![penting9 ](https://user-images.githubusercontent.com/62317435/79001261-5a547d80-7b78-11ea-93b9-99cb1e451939.jpg)
+
+Lalu untuk tampilannya akan menjadi seperti berikut ini : 
+
 ![penting10 ](https://user-images.githubusercontent.com/62317435/79001270-5e809b00-7b78-11ea-9a2e-af879caedf6e.jpg)
+
+Kemudian buka app component.html, dan tambahkanlah beberapa code seperti berikut ini : 
+
 ![penting 11](https://user-images.githubusercontent.com/62317435/79001199-3e50dc00-7b78-11ea-9703-d3748f02d675.jpg)
+
+Lalu untuk tampilannya akan menjadi seperti berikut ini : 
+
 ![penting12](https://user-images.githubusercontent.com/62317435/79001274-5fb1c800-7b78-11ea-876b-502d520ed24a.jpg)
+
+Kemudian cari folder tambah-alamatcomponent.html, kemudian tambahkan code berikut ini di bagian tambah alamat. Code tambahan untuk menginput data Nama, Alamat, Kota, Provinsi, KodePos, dan Nomor hp. Seperti berikut ini : 
+
 ![penting13 ](https://user-images.githubusercontent.com/62317435/79001286-650f1280-7b78-11ea-83d3-d4c56f832d53.jpg)
+
+Kemudian buka appcomponent.html, tambahkan code seperti berikut ini : 
+
 ![penting14 ](https://user-images.githubusercontent.com/62317435/79001303-6d674d80-7b78-11ea-92f2-c14a31f5d523.jpg)
+
+Lalu untuk tampilannya akan menjadi seperti berikut ini : 
+
 ![penting15](https://user-images.githubusercontent.com/62317435/79001317-70623e00-7b78-11ea-9555-4b1fc2ead816.jpg)
 ![penting16](https://user-images.githubusercontent.com/62317435/79000997-e7e39d80-7b77-11ea-9450-614138db31c6.jpg)
 ![penting18](https://user-images.githubusercontent.com/62317435/79001064-034ea880-7b78-11ea-82ba-49e833311b54.jpg)
