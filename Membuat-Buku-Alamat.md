@@ -237,3 +237,66 @@ Lalu kita coba mengakses dengan mengetik "localhost/buku-alamat/. Jika berhasil 
 ![akses](https://user-images.githubusercontent.com/62317435/79049186-38c4c600-7c4c-11ea-8a82-632c3410663b.png)
 
 
+
+* Tahapan Masalah yang ditemui : 
+
+1.	Ketika membuat project baru dengan nama “buku-alamat”, masalahnya tidak bisa download data dengan selesai. Sehingga pada bagian node_modules tidak kedownload pada folder tersebut. 
+Penyelesaiannya : 
+Mengcopy node_module pada project sebelumnya karena, pada bagian node_module di project sebelumnya tidak ada yang diubah.
+
+2.	Terdapat masalah sinyal ketika ingin menginstall angular/material. Karena sinyalnya jelek.
+
+
+3.	Error terjadi di dalam app.module.ts. diline ke 21 MatCardModule cannot find. Setelah dicek lagi ad sedikit kesalahan dalam penulisan.
+
+
+4.	Terjadi masalah ketika mau mengecek status network di localhost sudah oke atau belum. Masalahnya karena lupa mengaktifkan XAMPP.
+
+
+5.	Terjadi error pada database, karena binggung menggunakan “localhost/phpMyAdmin”. Sempat mencoba menggunkanan SQLYog berhasil.
+
+
+6.	Terjadi masalah ketika mau mengecek data network di localhost sudah ada atau belum. Masalahnya karena database yang dibuat itu error sehingga ketika mau memanggil data dari database pun tidak terdeteksi.
+
+
+7.	Terjadi error juga ketika selesai melakukan pengeditan, dan penghapusan. Masalahnya ternyata pada bagian Api.service.ts belum dibuat fungsi program sehingga ketika hendak memanggil fungsi program di Api.service.ts tidak terdeteksi.
+
+
+
+Langkah Ngepush : 
+
+1. 
+
+![push1](https://user-images.githubusercontent.com/62317435/79049969-1d0fee80-7c51-11ea-9ae2-79683baa8a37.jpg) 
+
+
+2. 
+
+![push2](https://user-images.githubusercontent.com/62317435/79049970-1da88500-7c51-11ea-96f7-5dcf423950de.jpg)
+
+
+3. 
+
+![push3](https://user-images.githubusercontent.com/62317435/79049972-1e411b80-7c51-11ea-9859-62b81be1d5fc.jpg)
+
+
+4. 
+
+![push4](https://user-images.githubusercontent.com/62317435/79049974-1f724880-7c51-11ea-86bc-21a9a8a7a2bf.jpg)
+
+
+
+5.
+
+![push5](https://user-images.githubusercontent.com/62317435/79049963-15e8e080-7c51-11ea-99d7-295c427092c6.jpg)
+
+
+6.
+
+![push6](https://user-images.githubusercontent.com/62317435/79049965-184b3a80-7c51-11ea-8f25-481504ba4eec.jpg)
+
+
+7.
+
+![push7](https://user-images.githubusercontent.com/62317435/79049966-18e3d100-7c51-11ea-9c14-3a6bd0c3c88b.jpg)
+
