@@ -77,7 +77,19 @@ Kemudian buka appcomponent.html, tambahkan code seperti berikut ini :
 Lalu untuk tampilannya akan menjadi seperti berikut ini : 
 
 ![penting15](https://user-images.githubusercontent.com/62317435/79001317-70623e00-7b78-11ea-9555-4b1fc2ead816.jpg)
+
+Lalu perintah untuk menambahkan component detail-alamat. Isi dari component detail-alamat yaitu dalam bentuk .css, .ts, .html, .spec.ts. Untuk menambahkannya cukup dengan perintah “ ng generate component detail-alamat”. Gamabarannya seperti berikut ini : 
+
 ![penting16](https://user-images.githubusercontent.com/62317435/79000997-e7e39d80-7b77-11ea-9450-614138db31c6.jpg)
+
+Lalu perintah untuk menambahkan component dialog-konfirmasi. Isi dari component dialog-konfirmasi yaitu dalam bentuk .css, .ts, .html, .spec.ts. Untuk menambahkannya cukup dengan perintah “ ng generate component dialog-konfirmasi”. Gamabarannya seperti berikut ini : 
+
+![selip](https://user-images.githubusercontent.com/62317435/79046382-dfa06680-7c3a-11ea-8f4c-079bbbfb9f99.jpg)
+
+Lalu untuk tampilannya yaitu untuk menampilkan dialog konfirmasi untuk menghapus data seperti berikut : 
+
+![Capture](https://user-images.githubusercontent.com/62317435/79046325-7882b200-7c3a-11ea-85ff-e467bf89d5cf.JPG)
+
 ![penting18](https://user-images.githubusercontent.com/62317435/79001064-034ea880-7b78-11ea-82ba-49e833311b54.jpg)
 ![penting19](https://user-images.githubusercontent.com/62317435/79001084-0f3a6a80-7b78-11ea-9f79-b1dbeb4a924a.jpg)
 ![penting20](https://user-images.githubusercontent.com/62317435/79001092-13668800-7b78-11ea-8246-8203ed46e065.jpg)
