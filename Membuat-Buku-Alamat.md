@@ -90,9 +90,22 @@ Lalu untuk tampilannya yaitu untuk menampilkan dialog konfirmasi untuk menghapus
 
 ![Capture](https://user-images.githubusercontent.com/62317435/79046325-7882b200-7c3a-11ea-85ff-e467bf89d5cf.JPG)
 
+Setelah itu buka link : “github https://github.com/faridsurya/restapi_codeigniter3” untuk mendownload rest-api. Seperti berikut ini : 
+
 ![penting18](https://user-images.githubusercontent.com/62317435/79001064-034ea880-7b78-11ea-82ba-49e833311b54.jpg)
+
+Note : “Setelah mendownload rest-api, pindahkan seluruh datanya ke dalam Folder Httdoc yang ada di Xampp, dan jangan lupa ubah namanya menjadi rest-api.”
+
+Lanjut ke tahap selanjutnya yaitu membuat apiservice.ts, dengan perintah yang dituliskan di Cmd seperti berikut ini “ ng g service api”  
+
 ![penting19](https://user-images.githubusercontent.com/62317435/79001084-0f3a6a80-7b78-11ea-9f79-b1dbeb4a924a.jpg)
+
+Lanjut untuk membuat database melalui link “localhost/phpmyAdmin”. Untuk nama databasenya “buku-alamat”. Dan untuk tabelnya diberi nama “alamat”, lalu ada 8 kolom yaitu “ id, nama, hp, alamat ,kota ,propinsi ,email ,dan kodepos”. Untuk Primary key kolom “id”. Untuk lebih jelasnya seperti digamabr berikut ini : 
+
 ![penting20](https://user-images.githubusercontent.com/62317435/79001092-13668800-7b78-11ea-8246-8203ed46e065.jpg)
+
+
+
 ![penting21](https://user-images.githubusercontent.com/62317435/79001102-19f4ff80-7b78-11ea-9595-0e7a3ac55fd4.jpg)
 ![penting 22](https://user-images.githubusercontent.com/62317435/79001202-401a9f80-7b78-11ea-8902-6efd7407a524.jpg)
 ![penting 23](https://user-images.githubusercontent.com/62317435/79001204-40b33600-7b78-11ea-827c-99ad6340b351.jpg)
