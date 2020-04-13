@@ -128,9 +128,41 @@ Lalu perintah untuk menambahkan component detail-alamat. Isi dari component deta
 ![penting16](https://user-images.githubusercontent.com/62317435/79000997-e7e39d80-7b77-11ea-9450-614138db31c6.jpg)
 
 
+Setelah mendownload bagian detail-alamat, silahkan dibuka bagian detail-alamat.component.html dan masukkan code seperti berikut ini : 
+
+![image](https://user-images.githubusercontent.com/62317435/79094157-cacdeb00-7d80-11ea-90fd-d748b9bcf29e.png)
+
+
+Buka bagian app.component.ts, lalu tambahkan bagian buatAlamat() dan detailAlamat(). Contoh codenya seperti digambar berikut ini 
+
+![image](https://user-images.githubusercontent.com/62317435/79103993-d7aa0900-7d97-11ea-9c1c-008b80f2b23b.png)
+
+
+Buka bagian app.component.html, lalu tambahkan menu click dibagian detail. Untuk lebih jelasnya seperti berikut ini : 
+
+![image](https://user-images.githubusercontent.com/62317435/79104092-0fb14c00-7d98-11ea-85e5-3850e296fc90.png)
+
+
 Lalu perintah untuk menambahkan component dialog-konfirmasi. Isi dari component dialog-konfirmasi yaitu dalam bentuk .css, .ts, .html, .spec.ts. Untuk menambahkannya cukup dengan perintah “ ng generate component dialog-konfirmasi”. Gamabarannya seperti berikut ini : 
 
 ![selip](https://user-images.githubusercontent.com/62317435/79046382-dfa06680-7c3a-11ea-8f4c-079bbbfb9f99.jpg)
+
+
+Kemudian buka app.component.ts, lalu import "DialogKonfirmasiComponent" dan Export class Component "konfirmasi hapus" seperti berikut ini: 
+
+![image](https://user-images.githubusercontent.com/62317435/79104274-70408900-7d98-11ea-8ad0-67e2576cb706.png)
+
+![image](https://user-images.githubusercontent.com/62317435/79104279-746ca680-7d98-11ea-9652-d71f9bc28ff1.png)
+
+
+Buka bagian dialog.konfirmasi.component.html. Lalu ketiklah code berikut ini : 
+
+![image](https://user-images.githubusercontent.com/62317435/79104427-cb727b80-7d98-11ea-90fd-9d6c358876cc.png)
+
+
+Buka bagian dialog.konfirmasi.component.ts. Lalu updatelah codenya hingga menjadi berikut ini : 
+
+![image](https://user-images.githubusercontent.com/62317435/79104448-d4fbe380-7d98-11ea-8a30-8d2c1a092e3c.png)
 
 
 Lalu untuk tampilannya yaitu untuk menampilkan dialog konfirmasi untuk menghapus data seperti berikut : 
@@ -145,14 +177,31 @@ Setelah itu buka link : “github https://github.com/faridsurya/restapi_codeigni
 Note : “Setelah mendownload rest-api, pindahkan seluruh datanya ke dalam Folder Httdoc yang ada di Xampp, dan jangan lupa ubah namanya menjadi rest-api.”
 
 
+Lalu buka app.module.ts lalu import "HttpClientModule". Seperti berikut ini : 
+
+![image](https://user-images.githubusercontent.com/62317435/79104806-86027e00-7d99-11ea-9936-48947b9d736d.png)
+
+
 Lanjut ke tahap selanjutnya yaitu membuat apiservice.ts, dengan perintah yang dituliskan di Cmd seperti berikut ini “ ng g service api”  
 
 ![api](https://user-images.githubusercontent.com/62317435/79047407-86d3cc80-7c40-11ea-8c0e-0ccc036c7a06.jpg)
 
 
+Membuat fungsi status di api.service.ts seperti berikut ini : 
+
+![image](https://user-images.githubusercontent.com/62317435/79104937-ccf07380-7d99-11ea-86ed-1c8d2bac884d.png)
+
+
+Kemudian memanggil data pada server melalui komponen app.module.ts. Tambahkan code berikut ii pada app.module.ts seperti berikut ini : 
+
+![image](https://user-images.githubusercontent.com/62317435/79105029-088b3d80-7d9a-11ea-8fb4-5ff11553a85f.png)
+
+
 Kemudian kita mengecek status network dalam website. Dengan cara menekan tombol (Ctrl+Shift+i ). Maka akan muncul tampilan seperti berikut 
 
 ![penting19](https://user-images.githubusercontent.com/62317435/79001084-0f3a6a80-7b78-11ea-9f79-b1dbeb4a924a.jpg)
+
+Note : "jangan lupa pastikan XAMPP pada laptop kita menyala terlebih dahulu dan Start bagian Apache dan MYSql"
 
 
 Lanjut untuk membuat database melalui link “localhost/phpmyAdmin”. Untuk nama databasenya “buku-alamat”. Dan untuk tabelnya diberi nama “alamat”, lalu ada 8 kolom yaitu “ id, nama, hp, alamat ,kota ,propinsi ,email ,dan kodepos”. Untuk Primary key kolom “id”. Untuk lebih jelasnya seperti digamabr berikut ini : 
@@ -160,9 +209,28 @@ Lanjut untuk membuat database melalui link “localhost/phpmyAdmin”. Untuk nam
 ![penting20](https://user-images.githubusercontent.com/62317435/79001092-13668800-7b78-11ea-8246-8203ed46e065.jpg)
 
 
+Mengeksekusi kode sql berikut ini : 
+
+![image](https://user-images.githubusercontent.com/62317435/79105290-923b0b00-7d9a-11ea-9ab1-161a79a3757f.png)
+
+Buka file pada application/config/database.php dan isikan buku_alamat pada atribut database sesuai dengan nama database yang sudah kita buat pada langkah pertama.
+
+![image](https://user-images.githubusercontent.com/62317435/79105493-f52ca200-7d9a-11ea-8b55-0f174b6c537d.png)
+
+
+Berikutnya buka file application/controllers/Api.php yang ada pada aplikasi API Codeigniter.
+
+![image](https://user-images.githubusercontent.com/62317435/79105595-2c02b800-7d9b-11ea-9d08-417ebde02485.png)
+
+
 Mengupdate file/data dalam api.service.ts menjadi seperti berikut ini : 
 
 ![update](https://user-images.githubusercontent.com/62317435/79047681-63aa1c80-7c42-11ea-9279-20a3c6ed324a.jpg)
+
+
+Update file app.component.ts.
+
+![image](https://user-images.githubusercontent.com/62317435/79105731-6d936300-7d9b-11ea-91bb-265cd965f516.png)
 
 
 Kemudian mengecek lagi network  dalam html dengan cara (Ctrl+shift+i), jika hasilnya seperti Digambar silahkan lanjut ke tahap berikutnya : 
