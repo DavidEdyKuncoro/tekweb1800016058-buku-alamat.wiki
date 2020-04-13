@@ -43,6 +43,11 @@ Kemudian buka appcomponent.css, dan masukkan code seperti berikut ini :
 ![pentingfive](https://user-images.githubusercontent.com/62317435/79001182-37c26480-7b78-11ea-9000-9bcc30b3d8ca.jpg)
 
 
+Kemudian buka app.module.ts,lalu imporkan {MatButtonModule} menjadi seperti berikut ini : 
+
+![image](https://user-images.githubusercontent.com/62317435/79093348-319dd500-7d7e-11ea-8fd4-8ed5c2294729.png)
+
+
 Kemudian buka kembali appcomponent.html, dan tambahkan sedikit code tambahkan alamat seperti berikut ini : 
 
 ![penting6 ](https://user-images.githubusercontent.com/62317435/79001236-4f99e880-7b78-11ea-86bb-1bd701aaf377.jpg)
@@ -51,6 +56,11 @@ Kemudian buka kembali appcomponent.html, dan tambahkan sedikit code tambahkan al
 Lalu untuk tampilannya akan menjadi seperti berikut ini : 
 
 ![penting7 ](https://user-images.githubusercontent.com/62317435/79001246-545e9c80-7b78-11ea-8e4f-3495edccedc6.jpg)
+
+
+Buka app.module.ts, lalu importkan {MatListModule} dan {MatIconModule} menjadi seperti berikut ini 
+
+![image](https://user-images.githubusercontent.com/62317435/79093521-affa7700-7d7e-11ea-8e5a-1628b3eb5a22.png)
 
 
 Kemudian buka lagi app component.html, tambahkanlah kode hingga menjadi seperti berikut ini : 
@@ -68,6 +78,11 @@ Lalu untuk tampilannya akan menjadi seperti berikut ini :
 ![penting10 ](https://user-images.githubusercontent.com/62317435/79001270-5e809b00-7b78-11ea-9a2e-af879caedf6e.jpg)
 
 
+Buka app.module.ts, kemudian importkan lagi {MatMenuModule} sehingga kodenya menjadi seperti berikut ini : 
+
+![image](https://user-images.githubusercontent.com/62317435/79093628-11224a80-7d7f-11ea-8a09-5ee6516c2c80.png)
+
+
 Kemudian buka app component.html, dan tambahkanlah beberapa code seperti berikut ini : 
 
 ![penting 11](https://user-images.githubusercontent.com/62317435/79001199-3e50dc00-7b78-11ea-9703-d3748f02d675.jpg)
@@ -76,6 +91,21 @@ Kemudian buka app component.html, dan tambahkanlah beberapa code seperti berikut
 Lalu untuk tampilannya akan menjadi seperti berikut ini : 
 
 ![penting12](https://user-images.githubusercontent.com/62317435/79001274-5fb1c800-7b78-11ea-876b-502d520ed24a.jpg)
+
+
+Buka lagi app.module.ts, lalu import {MatDialogModule},{MatFormfiledModule},dan {MatInputModule}. Sehingga untuk code di bagian app.module.ts menjadi seperti berikut ini : 
+
+![image](https://user-images.githubusercontent.com/62317435/79093718-55ade600-7d7f-11ea-8c2b-cc1762fc0e21.png)
+
+
+Lalu, buka app.module.ts dan import{TambahAlamatComponent} dan declarations{TambahAlamatComponent}. Sehingga untuk codenya menjadi seperti berikut ini : 
+
+![image](https://user-images.githubusercontent.com/62317435/79093961-1a5fe700-7d80-11ea-80f8-2e3c79d45825.png)
+
+
+Buka app.component.html dan perbaharui lah codenya hingga menjadi seperti berikut ini : 
+
+![image](https://user-images.githubusercontent.com/62317435/79094000-3a8fa600-7d80-11ea-8277-4d91467386a3.png)
 
 
 Kemudian cari folder tambah-alamatcomponent.html, kemudian tambahkan code berikut ini di bagian tambah alamat. Code tambahan untuk menginput data Nama, Alamat, Kota, Provinsi, KodePos, dan Nomor hp. Seperti berikut ini : 
