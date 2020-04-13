@@ -103,17 +103,17 @@ Lalu, buka app.module.ts dan import{TambahAlamatComponent} dan declarations{Tamb
 ![image](https://user-images.githubusercontent.com/62317435/79093961-1a5fe700-7d80-11ea-80f8-2e3c79d45825.png)
 
 
-Buka app.component.html dan perbaharui lah codenya hingga menjadi seperti berikut ini : 
-
-![image](https://user-images.githubusercontent.com/62317435/79094000-3a8fa600-7d80-11ea-8277-4d91467386a3.png)
-
-
 Kemudian cari folder tambah-alamatcomponent.html, kemudian tambahkan code berikut ini di bagian tambah alamat. Code tambahan untuk menginput data Nama, Alamat, Kota, Provinsi, KodePos, dan Nomor hp. Seperti berikut ini : 
 
 ![penting13 ](https://user-images.githubusercontent.com/62317435/79001286-650f1280-7b78-11ea-83d3-d4c56f832d53.jpg)
 
 
-Kemudian buka appcomponent.html, tambahkan code seperti berikut ini : 
+Kemudian buka app.component.ts lalu import {MatDialog}, dan {TambahAlamatComponent}. Sesuaikan codenya hingga seperti digambar berikut ini :
+
+![image](https://user-images.githubusercontent.com/62317435/79094157-cacdeb00-7d80-11ea-90fd-d748b9bcf29e.png)
+
+
+Kemudian buka appcomponent.html, perbaruilah code hingga menjadi seperti berikut ini : 
 
 ![penting14 ](https://user-images.githubusercontent.com/62317435/79001303-6d674d80-7b78-11ea-92f2-c14a31f5d523.jpg)
 
